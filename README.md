@@ -2,7 +2,7 @@
 
 **BS-MS @ IISER Mohali · Physics + AI + whatever's interesting**
 
-I trace light near black holes, build edge-AI systems, and occasionally convince a quantum computer to do chemistry. Currently chasing correlated electrons in quantum materials and figuring out what happens to photons near supermassive black holes. Also: football, Spider-Man, and finding the tastiest food in Mohali.
+I trace light near black holes, build edge-AI systems, and occasionally convince a quantum computer to do chemistry. Currently chasing correlated electrons in quantum materials and decoding quantum algorithms for molecular chemistry. Also: football, Spider-Man, and finding the tastiest food in Mohali.
 
 ---
 
