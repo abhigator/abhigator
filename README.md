@@ -78,6 +78,7 @@ Quantum Computation & Quantum Information · Statistical Mechanics · Particle P
 
 ## 📬 reach me
 
+[![Email](https://img.shields.io/badge/abhishek.mtp@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhishek.mtp@gmail.com)
 [![Email](https://img.shields.io/badge/vsabhishek.cbe@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vsabhishek.cbe@gmail.com)
 
 ---
