@@ -10,6 +10,7 @@ I trace light near black holes, build edge-AI systems, and occasionally convince
 ## 🔭 What I'm Doing Right Now
 - ⚛️ **Quantum algorithms for quantum chemistry** — hybrid quantum-classical workflows using DMET + SQD at IIT Bombay
 - 🧲 **Magnetotransport in quantum materials** — mechanical exfoliation, device fab, low-temperature physics at INST Mohali
+- 🧠 **Psychedelic dataset analysis** — applying manifold learning approaches to uncover structure in psychedelic data at NIMHANS
 - 🚀 Thinking about what to break next
 
 ## 🛠️ Things I've Built & Broken
@@ -25,6 +26,7 @@ I trace light near black holes, build edge-AI systems, and occasionally convince
 ## 🧪 Labs & Internships
 
 ```
+NIMHANS           →  psychedelic dataset analysis (manifolds)      [ongoing]
 IIT Bombay        →  quantum algorithms for electronic structure   [2026 – now]
 INST Mohali       →  quantum materials & magnetotransport          [2025 – now]
 IIA Bangalore     →  ray tracing near supermassive black holes     [May – Jul 2025]
@@ -96,5 +98,3 @@ Quantum Computation & Quantum Information · Statistical Mechanics · Particle P
 <div align="center">
   <!---->
 </div>
-
-<p align="center"><sub>V S ABHISHEK · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=abhigator">GitSkins</a></sub></p>
