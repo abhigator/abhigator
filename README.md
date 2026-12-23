@@ -2,6 +2,8 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
+<p align="center">🌐 <a href="https://abhigator.github.io/"><b>abhigator.github.io</b></a></p>
+
 ## 📌 About Me
 **BS-MS @ IISER Mohali · Physics + AI + whatever's interesting**
 
@@ -80,6 +82,8 @@ Quantum Computation & Quantum Information · Statistical Mechanics · Particle P
 - 🤝 Co-Convenor, **Phi@I** — IISER Mohali Physics Club (2024–25)
 
 ## 🔗 Connect with Me
+🌐 **Website:** [abhigator.github.io](https://abhigator.github.io/)
+
 <p align="center"><a href="https://www.linkedin.com/in/v-s-abhishek-410268299" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:abhishek.mtp@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 [![Email](https://img.shields.io/badge/abhishek.mtp@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhishek.mtp@gmail.com)
